@@ -3,9 +3,9 @@
 
 ***
 ## 永久地址（大陆用户需科学上网）
-https://javcomics.space
+https://javcomics.fun/
 ### 当前可用地址
-https://javcomics.store 
+https://javcomics.icu/
 
 ***
 
